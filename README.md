@@ -1,1 +1,1 @@
-# POO_Diego_Velez
+# Repositorio para tareas del segundo semestre materia POO
